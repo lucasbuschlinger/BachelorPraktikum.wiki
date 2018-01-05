@@ -63,3 +63,23 @@ public class MagicPlugin extends Plugin {
 }
 ```
 Be aware, that only methods declared in the Interface/abstract Class will be accessible when loading the Plugin. _TODO: EXPLAIN_
+***
+## Implementing new Importer Plugins
+If you want to implement new importer plugins you have to implement the [Importer Interface](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/Importer.java) as it is OpenDiabetes' `ExtensionPoint` for import functionality.  
+There are already some abstract classes implementing functionality shared by multiple importer plugins:
+- The [AbstractImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/importer/AbstractImporter.java)
+- The [FileImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/importer/FileImporter.java)
+- The [CSVImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/importer/CSVImporter.java), for importing CSV based data
+
+It may be useful to check them prior to implementing new plugins.
+
+Regardless of whether you choose to use any of the already implemented functionality or not, it is absolutely mandatory to adhere to the plugins structure. This means that any plugin for importing data belongs inside of the [...plugin.importer](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/plugins/de/opendiabetes/vault/plugin/importer) package and **must** be placed there.
+***
+## Implementing new Exporter Plugins
+If you want to implement new exporter plugins you have to implement the [Exporter Interface](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/exporter/Exporter.java) as it is OpenDiabetes' `ExtensionPoint` for export functionality.  
+As with the importers there are already some abstract classes implementing functionality shared by multiple plugins:
+- The [AbstractExporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/exporter/AbstractExporter.java)
+- The [FileExporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/exporter/FileExporter.java)
+- The [CSVFileExporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/exporter/CSVFileExporter.java), for exporting to CSV based files
+
+And again, as with the importers, it is absolutely mandatory to adhere to the plugin structure. This means that any plugin for exporting data belongs inside of the [...plugin.exporter](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/plugins/de/opendiabetes/vault/plugin/exporter) package and **must** be placed there. 
