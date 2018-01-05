@@ -1,0 +1,65 @@
+# Basics
+As defined by [PF4J](https://github.com/decebals/pf4j) the important parts for plugins are  
+a) `ExtensionPoint`  
+b) `Extension`  
+An `ExtensionPoint`defines the hook of the plugin to hang onto. This is a 1-n relation, so there can be an endless amount of plugins defined to a single ExtensionPoint. Extension points usually are either a Java Interface or an abstract Java Class which defines the base functionality shared and subsequently implemented by all plugins of that type.
+
+When using an Interface as an Extension Point the code has to look something like this:  
+```
+public interface Magic extends ExtensionPoint {
+    
+   // You may declare any number of methods/functions in here,
+       but bear in mind that these have to be implemented in ALL of this type.
+
+   public void setVariable(Object variable);
+   public Object getVariable();
+}
+```
+Similarly it looks like this, when declaring an abstract Class as an Extension Point:
+```
+public abstract class Magic extends ExtensionPoint {
+
+   // Again, you may declare and define any number of methods/functions in here,
+       but bear in mind that these have to be implemented in ALL of this type.
+
+   private int magicNumber;
+
+   public void setMagicNumber(int n) {
+      this.magicNumber = n;
+   }
+   public int getMagicNumber() {
+      return this.magicNumber;
+   }
+
+   public abstract square();
+   public abstract root();
+}
+```
+
+Now that the definition of `ExtensionPoint`s is out of the way, let's look at the actual implementation of plugins:  
+At this step it does not matter, whether the ExtensionPoint was declared as an Interface or an abstract Class.  
+We still are obliged to follow PF4Js definitions, which makes it necessary to wrap the implementation inside an extension of the `Plugin` class, which will then look like that:
+```
+public class MagicPlugin extends Plugin {
+   
+   // The constructor which is used by the framework to instantiate the plugin.
+       It has to match the super's, for more info see PF4
+   public MagicPlugin(final PluginWrapper wrapper) {
+      super(wrapper);
+   }
+
+   // Now this is where the actual implementation of the plugin follows
+        This class has to implement/inherit the Interface/abstract class defined as ExtensionPoint
+        or inherit any class doing that.
+   @Extension
+   public static class MagicPluginImplementation extends Magic {
+      public square() {
+         ...
+      }
+      public root() {
+         ...
+      }
+   }
+}
+```
+Be aware, that only methods declared in the Interface/abstract Class will be accessible when loading the Plugin. _TODO: EXPLAIN_
