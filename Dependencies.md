@@ -1,6 +1,6 @@
 # Full list of dependencies
 
-The following resources are necessary to use the OpenDiabetes Engine and it's plugins as well as for developing new ones:
+The following resources are necessary to use the OpenDiabetes Engine and its plugins as well as for developing new ones:
 ***
 ## Plugin Framework for Java
 The Plugin Framework for Java (PF4J) is the base of all plugins implemented.  
