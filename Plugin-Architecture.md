@@ -4,7 +4,7 @@ There exist three types of plugins:
   - Interpreter plugins
   - Exporter plugins
 
-Each of these types represent a step in processing data on their way to the database or out of it.
+Each of these types represents a step in processing data on their way to the database or out of it.
 ***
 ### Importer
 Importer plugins have the task to read any kind of file and transform their contents to so called [VaultEntries](insertlinktoVEhere).  
@@ -17,6 +17,7 @@ There currently are exporters of the following kinds:
 - To export data similar to VaultEntries to easily import them into other instances of OpenDiabetes
 - To export data as a database dump
 - To export only a slice of the data as CSV entries
+
 The exporters also share several abstract classes from which they inherit functionality shared by multiple exporters.
 
 ### Interpreters
