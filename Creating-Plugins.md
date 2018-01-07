@@ -15,7 +15,7 @@ public interface Magic extends ExtensionPoint {
    public Object getVariable();
 }
 ```
-Similarly it looks like this, when declaring an abstract Class as an Extension Point:
+Similarly, it looks like this when declaring an abstract Class as an Extension Point:
 ```
 public abstract class Magic extends ExtensionPoint {
 
@@ -31,8 +31,8 @@ public abstract class Magic extends ExtensionPoint {
       return this.magicNumber;
    }
 
-   public abstract square();
-   public abstract root();
+   public abstract int square();
+   public abstract double root();
 }
 ```
 
@@ -53,18 +53,18 @@ public class MagicPlugin extends Plugin {
         or inherit any class doing that.
    @Extension
    public static class MagicPluginImplementation extends Magic {
-      public square() {
+      public int square() {
          ...
       }
-      public root() {
+      public double root() {
          ...
       }
    }
 }
 ```
-Be aware, that only methods declared in the Interface/abstract Class will be accessible when loading the Plugin. _TODO: EXPLAIN_
+Be aware that only methods declared in the Interface/abstract Class will be accessible when loading the Plugin. _TODO: EXPLAIN_
 
-In order for PF4J to find the plugin when wanting to use it there has to be a `plugin.properties` in every package implementing an actual plugin. This file is used by the `PluginManager` and with it by the the `PluginClassLoader` to find the class containing the implemented plugin.  
+In order for PF4J to find the plugin when wanting to use it there has to be a `plugin.properties` in every package implementing an actual plugin. This file is used by the `PluginManager` and with it by the `PluginClassLoader` to find the class containing the implemented plugin.  
 Thus any package containing an implementation of a plugin has to look like this:
 ```
 package
@@ -74,7 +74,7 @@ package
 ```
 _//**TODO:** the above structure is wrong in general and only applies to the build script used in the main project, clarification and general structure needed._
 
-The most important contents of the plugins.properties file are the plugin's name(ID), location of the class, it's dependencies to other plugins, developer of the plugin and it's version. It will then look like this (at the example of the above MagicPlugin):
+The most important contents of the plugins.properties file are the plugin's name(ID), location of the class, its dependencies to other plugins, developer of the plugin and its version. It will then look like this (at the example of the above MagicPlugin):
 ```
 plugin.class=de.opendiabetes.plugin.MagicPlugin
 plugin.dependencies=
