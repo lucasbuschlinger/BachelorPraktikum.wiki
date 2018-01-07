@@ -72,7 +72,9 @@ package
 ---- plugin.properties
 ---- PluginImplementation.java
 ```
-The most important contents of the plugins.properties file are the plugin's name(ID), location of the class, it's dependencies to other plugins, developer of the plugin and it's version. It while then look like this (at the example of the above MagicPlugin):
+_//**TODO:** the above structure is wrong in general and only applies to the build script used in the main project, clarification and general structure needed._
+
+The most important contents of the plugins.properties file are the plugin's name(ID), location of the class, it's dependencies to other plugins, developer of the plugin and it's version. It will then look like this (at the example of the above MagicPlugin):
 ```
 plugin.class=de.opendiabetes.plugin.MagicPlugin
 plugin.dependencies=
@@ -91,6 +93,7 @@ There are already some abstract classes implementing functionality shared by mul
 It may be useful to check them prior to implementing new plugins.
 
 Regardless of whether you choose to use any of the already implemented functionality or not, it is absolutely mandatory to adhere to the plugins structure. This means that any plugin for importing data belongs inside of the [...plugin.importer](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/plugins/de/opendiabetes/vault/plugin/importer) package and **must** be placed there.
+_//**TODO:** plugins must not be places in this package, do they? They only have to implement the Importer Interface. But is it recommended to do so to use the abstract classes._
 ***
 ## Implementing new Exporter Plugins
 If you want to implement new exporter plugins you have to implement the [Exporter Interface](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/exporter/Exporter.java) as it is OpenDiabetes' `ExtensionPoint` for export functionality.  
