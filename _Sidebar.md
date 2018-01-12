@@ -5,5 +5,5 @@
   * [Basics](Creating-Plugins#basics)
   * [New Importers](Creating-Plugins#implementing-new-importer-plugins)
   * [New Exporters](Creating-Plugins#implementing-new-exporter-plugins)
-     * [Create your own Importer]
+     * [Create your own Importer](Tutorial)
 * [Dependencies](Dependencies)
