@@ -19,7 +19,7 @@ Its source code and documentation can be found here: [OrmLite](http://ormlite.co
 ## Log4j2
 There is a lot of logging happening, especially when using the plugins.
 For this to work Apache's Log4j2 is used.
-Its source code and documentation can be found here: [Log4j](https://logging.apache.org/log4j/2.x/)
+Its source code and documentation can be found here: [Log4j2](https://logging.apache.org/log4j/2.x/)
 
 ## Gson
 As database dumps can both be imported and data as such be exported there is need for a typical datastructure.
