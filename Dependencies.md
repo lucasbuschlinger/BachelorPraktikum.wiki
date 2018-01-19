@@ -16,9 +16,9 @@ OrmLite provides this simple and lightweight functionality to interface with SQL
 Currently the OrmLite-Core and OrmLite-JDBC libraries are used.
 Its source code and documentation can be found here: [OrmLite](http://ormlite.com/)
 
-## Log4j
+## Log4j2
 There is a lot of logging happening, especially when using the plugins.
-For this to work Apache's Log4j is used.
+For this to work Apache's Log4j2 is used.
 Its source code and documentation can be found here: [Log4j](https://logging.apache.org/log4j/2.x/)
 
 ## Gson
