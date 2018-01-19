@@ -24,3 +24,7 @@ What you have to implement:
 ### CSVImporter
 If you are going to import CSV data this is your starting point. For ease of use, there is a project with all but the actual importing methods implemented to build your plugin. Please see the tutorial on this project.
 
+## The Importer Interface
+
+TODO add the plugin interface
+
