@@ -93,6 +93,7 @@ There are already some abstract classes implementing functionality shared by mul
 It may be useful to check them prior to implementing new plugins.
 
 Regardless of whether you choose to use any of the already implemented functionality or not, it is absolutely mandatory to adhere to the plugins structure. This means that any plugin for importing data belongs inside of the [...plugin.importer](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/plugins/de/opendiabetes/vault/plugin/importer) package and **must** be placed there.
+To get started writing your own Importer for OpenDiabetes check out this step by step [tutorial](https://github.com/lucasbuschlinger/BachelorPraktikum/wiki/Creating-your-own-Importer).
 _//**TODO:** plugins must not be places in this package, do they? They only have to implement the Importer Interface. But is it recommended to do so to use the abstract classes._
 ***
 ## Implementing new Exporter Plugins
