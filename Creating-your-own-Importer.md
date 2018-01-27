@@ -1,7 +1,7 @@
 # Decide where to start
 Writing a new Importer is an easy Task. To do so you must write a Plugin extending the Importer Interface. There are two options to continue:
 1. Implement the Importer Interface from Scratch ([project ready to use, interface only]())
-2. Use one of the existing abstractions **AbstractImporter** --> **FileImporter** --> **CSVImporter** ([project ready to use, containing abstract classes]())
+2. Use one of the existing abstractions **AbstractImporter** --> **FileImporter** --> **CSVImporter** ([project ready to use, containing abstract classes](https://github.com/Magnusgaertner/OpenDiabetesImporterPlugin))
 
 ## Explaining the abstractions
 ### No abstraction (implementing the [Importer Interface](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/Importer.java))
