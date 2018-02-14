@@ -1,3 +1,3 @@
 Getting started 
-please make shure to read the decide where to start section first before you continue. Then:
+please make sure to read the decide where to start section first before you continue. Then:
 Download/Clone 
