@@ -1,6 +1,6 @@
 This is an example help page. It needs to be provided in an english localized version as a help.md file in every plugin. You can also find this template in the following languages here:
 
-* [German](https://github.com/lucasbuschlinger/BachelorPraktikum/wiki/Plugin-Help-Page-(german))
+* [German](Plugin-Help-Page-(german))
 
 # Sample Plugin
 ver 1.0.1
