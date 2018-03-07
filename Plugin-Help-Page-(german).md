@@ -4,6 +4,7 @@ This is an example help page. It needs to be provided in an english localized ve
 
 # Sample Plugin
 ver 1.0.1
+
 Klassifikation: Importer
 
 Übersicht
