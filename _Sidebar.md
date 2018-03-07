@@ -6,5 +6,8 @@
   * [New Importers](Creating-Plugins#implementing-new-importer-plugins)
     * [Create your own Importer](Creating-your-own-Importer)
   * [New Exporters](Creating-Plugins#implementing-new-exporter-plugins)
-    
+
+* [Plugin Help Pages]
+  * [English](Plugin-Help-Page-(english))
+  * [German](Plugin-Help-Page-(german))
 * [Dependencies](Dependencies)
