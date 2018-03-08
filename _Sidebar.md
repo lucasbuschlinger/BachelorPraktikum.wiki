@@ -12,3 +12,5 @@
   * [English](Plugin-Help-Page-(english))
   * [German](Plugin-Help-Page-(german))
 * [Dependencies](Dependencies)
+
+* [JavaDoc](JavaDoc)
