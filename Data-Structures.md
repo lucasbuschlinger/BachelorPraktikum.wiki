@@ -1,5 +1,5 @@
 # Overview
-This following data structures are available for use within OpenDiabetes:   
+The following data structures are available for use within OpenDiabetes:   
 * Internal:
   * [VaultEntry](#VaultEntry)
   * [SliceEntry](#SliceEntry)
