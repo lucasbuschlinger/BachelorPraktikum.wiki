@@ -1,6 +1,7 @@
 # Contents
 * [Home](Home)
 * [Plugin Architecture](Plugin-Architecture)
+* [Data Structures](Data-Structures)
 * [Creating Plugins](Creating-Plugins)
   * [Basics](Creating-Plugins#basics)
   * [New Importers](Creating-Plugins#implementing-new-importer-plugins)
