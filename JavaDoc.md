@@ -1,0 +1,1 @@
+### The JavaDoc for OpenDiabetes can be viewed [here](https://lucasbuschlinger.github.io/BachelorPraktikum/).
