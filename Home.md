@@ -6,6 +6,3 @@ This wiki contains info on the following topics:
 - Creating totally new types of plugins
 - The plugins architecture
 - The dependencies needed
-
-***
-_This wiki is a living document and will be updated many times in the following months._
