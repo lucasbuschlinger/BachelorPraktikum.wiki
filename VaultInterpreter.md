@@ -5,6 +5,8 @@ Classification: Interpreter
 
 The VaultInterpreter is an abstract class which all actual interpreter plugins currently inherit from. It is also a subclass of [AbstractPlugin](AbstractPlugin). It defines basic functionality needed by all interpreters, such as access to the database. Furthermore, the VaultInterpreter implements the [Interpreter](Interpreter) interface which specifies another function needed by all interpreters: The interpret function.
 
+---
+
 Creating a new interpreter plugin using the VaultInterpreter
 -----
 In order to create your own interpreter plugin you need to adhere to the above-mentioned structure. Specifically, every interpreter plugin needs to:
