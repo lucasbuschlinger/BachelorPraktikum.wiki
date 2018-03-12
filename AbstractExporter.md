@@ -14,7 +14,7 @@ Creating a new exporter plugin using the AbstractExporter
 -----
 In order to create your own exporter plugin you need to adhere to the above-mentioned structure. Specifically, every exporter plugin needs to:
 
-* implement the Exporter interface
+* implement the [Exporter](Exporter) interface
 * provide an implementation for the functions setEntries(List<?> entries) and exportDataToFile(String filepath, List<VaultEntry> data)
 * provide an implementation for all other abstract functions / functions declared in the implemented interfaces
 * have a .properties file.
