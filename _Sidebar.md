@@ -5,6 +5,7 @@
     * [Abstract Exporter](Abstract-Exporter)
     * [File Exporter](File-Exporter)
     * [CSV File Exporter](CSV-File-Exporter)
+    * [Vault Exporter](Vault-Exporter)
 * [Data Structures](Data-Structures)
 * [Creating Plugins](Creating-Plugins)
   * [Basics](Creating-Plugins#basics)
