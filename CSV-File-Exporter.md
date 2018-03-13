@@ -1,4 +1,4 @@
-The CSVFileExporter is an abstract subclass of the AbstractExporter and a direct subclass of the FileExporter. It provides a more specific implementation of the function writeToFile and supports exporting files in the .csv format.
+The CSVFileExporter is an abstract subclass of the [Abstract Exporter](Abstract-Exporter) and a direct subclass of the [File Exporter](File-Exporter). It provides a more specific implementation of the function writeToFile and supports exporting files in the .csv format.
 
 Creating a new exporter plugin using the CSVFileExporter
 -----
