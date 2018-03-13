@@ -2,10 +2,6 @@
 * [Home](Home)
 * [Plugin Architecture](Plugin-Architecture)
   * Exporters
-    * [Abstract Exporter](Abstract-Exporter)
-    * [File Exporter](File-Exporter)
-    * [CSV File Exporter](CSV-File-Exporter)
-    * [Vault Exporter](Vault-Exporter)
     * [AbstractExporter](AbstractExporter)
     * [FileExporter](FileExporter)
     * [CSVFileExporter](CSVFileExporter)
