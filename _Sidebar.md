@@ -10,6 +10,8 @@
     * [CSVFileExporter](CSVFileExporter)
     * [VaultExporter](VaultExporter)
 * [Data Structures](Data-Structures)
+  * [Internal Data Structures](Internal-Data-Structures)
+  * [Data Structures for Exporting](Data-Structures-for-Exporting)
 * [Creating Plugins](Creating-Plugins)
   * [Basics](Creating-Plugins#basics)
   * [New Importers](Creating-Plugins#implementing-new-importer-plugins)
