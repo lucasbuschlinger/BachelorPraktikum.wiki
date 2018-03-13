@@ -1,8 +1,5 @@
 Overview
 -----
-Version 0.0.1  
-Classification: Exporter
-
 The FileExporter is an abstract subclass of the [AbstractExporter](AbstractExporter). The FileExporter provides an implementation for some of the functions it inherits from the AbstractExporter, namely: exportDataToFile, writeToFile and prepareData.  
 The purpose of this class is to define functionality used by all file exporter plugins.
 
