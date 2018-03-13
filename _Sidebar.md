@@ -1,6 +1,9 @@
 # Contents
 * [Home](Home)
 * [Plugin Architecture](Plugin-Architecture)
+  * Importers
+  * Interpreters
+    * [VaultInterpreter](VaultInterpreter)
   * Exporters
     * [AbstractExporter](AbstractExporter)
     * [FileExporter](FileExporter)
