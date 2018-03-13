@@ -1,8 +1,5 @@
 Overview
 -----
-Version 0.0.1  
-Classification: Exporter
-
 The VaultExporter is an abstract subclass of the [AbstractExporter](AbstractExporter) and a direct subclass of the [CSVFileExporter](CSVFileExporter). It provides a more specific implementation of the function prepareData.  
 The purpose of this class is to define functionality used by exporter plugins that export [VaultCsvEntries](VaultCsvEntry) as .csv files.
 
