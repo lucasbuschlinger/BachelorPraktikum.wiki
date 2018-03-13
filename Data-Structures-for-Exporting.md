@@ -7,7 +7,7 @@ The following data structures are available in OpenDiabetes for exporting data t
 * JSON based Structures
   * [ODVDBJSONPseudoEntry](#ODVDBJSONPseudoEntry)
 
-These data structures define how the exported data will look inside export files. As such they all implement the [ExportEntry Interface](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/container/csv/ExportEntry.html) and thus define conversions from the internal data structures to textual forms, such as CSV or JSON.
+These data structures define how the exported data will look like inside export files. As such they all implement the [ExportEntry Interface](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/container/csv/ExportEntry.html) and thus define conversions from the internal data structures to textual forms, such as CSV or JSON.
 
 For more available data structures see: [Data Structures](Data-Structures).
 
