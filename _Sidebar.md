@@ -1,6 +1,7 @@
 # Contents
 * [Home](Home)
 * [Plugin Architecture](Plugin-Architecture)
+  * Interfaces 
   * Importers
     * [AbstractFileImporter](AbstractFileImporter)
     * [CSVImporter](CSVImporter)
