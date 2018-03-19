@@ -6,9 +6,9 @@ One chooses an interface as a starting point, thereby interfaces may extend lowe
 Once one has checked the general and more specific interfaces, the next step are the abstract classes inheriting from the interfaces. Furthermore, it must be considered one thing. Every plugin descents from the AbstractPlugin which extends the interface OpenDiabetesPlugin. So, the Importer, Exporter and Interpreter Interface have to extends OpenDiabetesPlugin as well.
 
 ## Currently provided interfaces:
-Importer
-Exporter
-Interpreter
+[Importer](insertlinktoVEhere)   
+[Exporter](insertlinktoVEhere)   
+[Interpreter](insertlinktoVEhere)   
 
 ## How to use interfaces to create a new plugin:
 Creating a new plugin, one has to choose the category (Importer, Interpreter and Exporter). According to which basic type the plugin refers to, there are already interfaces which provide functionality for the specific types. Proceeding from this, abstract classes have to be examined as the next step.
