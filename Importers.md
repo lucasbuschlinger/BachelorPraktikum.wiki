@@ -40,7 +40,7 @@ The .properties file should at the very least contain the key compatiblePlugins,
 ### AbstractCrawlerImporter
 
 The AbstractCrawlerImporter is an abstract importer class and a subclass of [AbstractPlugin](AbstractPlugin).  
-It implements the [CrawlerImporter](CrawlerImporter) interface which specifies a function needed by all crawler importers: importData(String username, String password).  
+It implements the [CrawlerImporter](CrawlerImporter) interface which specifies a function needed by all crawler importers: importData(String username, String password). What distinguishes the crawler importers from file based importers is that crawler importers get the data from the internet and need to authenticate themselves, while file based importers simply parse local files in order to get data.  
 The purpose of this class is to define functionality needed by all kinds of crawler importers. Thus, if you want to create your own crawler importer plugin, you can use the AbstractCrawlerImporter as a starting point.  
 The JavaDoc of the AbstractCrawlerImporter can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/crawlerimporter/AbstractCrawlerImporter.html).
 
