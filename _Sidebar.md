@@ -2,9 +2,7 @@
 * [Home](Home)
 * [Plugin Architecture](Plugin-Architecture)
   * [Interfaces](Interfaces)
-  * Importers
-    * [AbstractFileImporter](AbstractFileImporter)
-    * [CSVImporter](CSVImporter)
+  * [Importers](Importers)
   * Interpreters
     * [VaultInterpreter](VaultInterpreter)
   * Exporters
