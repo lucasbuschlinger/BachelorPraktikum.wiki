@@ -1,5 +1,5 @@
 # Overview
-This article covers the build script used for both the plugin and base assembly as well as using additional features and tools, the [build.xml](build.xml).  
+This article covers the build script used for both the plugin and base assembly as well as using additional features and tools, the [build.xml](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/build.xml).  
 It uses [Apache Ant](https://ant.apache.org/), which is supported by most IDEs.  
 If you prefer a different build tool, take a look at [PF4J's documentation](http://www.pf4j.org/) for how to build plugins properly.
 
@@ -9,7 +9,7 @@ This target builds the base of OpenDiabetes as a JAR file. After building, this 
 Simply run `ant build-base` or execute the target from within an IDE. The compiled JAR will then reside inside the `export` folder.
 
 ## plugin
-This target builds all plugins, who's source code is located in the [`plugins`](plugins) folder. For information on how to write plugin see the [Creating Plugins](Creating-Plugins) article. Plugins will be build as ZIP archives containing all compiled source files, the properties files and the plugin's libraries.  
+This target builds all plugins, who's source code is located in the [`plugins`](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/plugins/de/opendiabetes/vault/plugin) folder. For information on how to write plugin see the [Creating Plugins](Creating-Plugins) article. Plugins will be build as ZIP archives containing all compiled source files, the properties files and the plugin's libraries.  
 Simply run `ant plugin` or execute the target from within an IDE. The build plugins will then reside inside the `export` folder.
 
 ## clean
@@ -17,7 +17,7 @@ This target cleans the working directory by cleaning all folders containing prod
 Simply run `ant clean` or execute the target from within an IDE and no build artifacts will remain in your working directory.
 
 ## reports
-This target generates HTML reports for both static code analysis as well as JUnit tests. For static code analysis the tools [FindBugs](http://findbugs.sourceforge.net/) and [checkstyle](http://checkstyle.sourceforge.net/) are used, the latter of which uses a customized rule set of the [sun_checks](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/sun_checks.xml), which can be viewed [here](reports/resources/checkstyle/sun_checks.xml).  
+This target generates HTML reports for both static code analysis as well as JUnit tests. For static code analysis the tools [FindBugs](http://findbugs.sourceforge.net/) and [checkstyle](http://checkstyle.sourceforge.net/) are used, the latter of which uses a customized rule set of the [sun_checks](https://github.com/checkstyle/checkstyle/blob/master/src/main/resources/sun_checks.xml), which can be viewed [here](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/reports/resources/checkstyle/sun_checks.xml).  
 Simply run `ant reports` or execute the target from within an IDE. The generated reports will then reside inside `reports` folder. You may also run each part individually by calling either `ant checkstyle`, `ant findbugs` or `ant test`.
 
 ## doc
