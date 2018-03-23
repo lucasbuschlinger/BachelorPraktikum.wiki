@@ -26,5 +26,5 @@ Simply run `ant reports` or execute the target from within an IDE. The full Java
 
 ---
 ### Notes
-- It is of course also still possible to use the tools and plugins of your favorite IDE to run the static analyses, test or build the documentation.
+- It is of course also still possible to use the tools and plugins of your favorite IDE to run the static analysis, test or build the documentation.
 - It might be beneficial to add the build.xml as a build script to your IDE as it should make using it easier and more convenient. Check your IDE's manual on how to do so.
