@@ -23,5 +23,5 @@
   * [English](Plugin-Help-Page-(english))
   * [German](Plugin-Help-Page-(german))
 * [Dependencies](Dependencies)
-* [Building](Building)
+* [Building (Ant-Targets)](Building-(Ant-Targets))
 * [JavaDoc](JavaDoc)
