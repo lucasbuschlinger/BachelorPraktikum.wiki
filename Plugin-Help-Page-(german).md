@@ -2,7 +2,7 @@ This is an example help page. It needs to be provided in an English localized ve
 
 * [English](Plugin-Help-Page-(english))
 
-**The German help files must be named `help-de.md`**
+**The German help files must be named `help-de.md` and placed in the plugin root folder (where also the `plugin.properties` is located)**
 
 # Sample Plugin
 Version 1.0.1  
