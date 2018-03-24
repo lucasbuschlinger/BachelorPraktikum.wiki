@@ -1,6 +1,8 @@
-This is an example help page. It needs to be provided in an english localized version as a help.md file in every plugin. You can also find this template in the following languages here:
+This is an example help page. It needs to be provided in an English localized version as a help.md file in every plugin. You can also find this template in the following languages here:
 
 * [English](Plugin-Help-Page-(english))
+
+**The German help files must be named help-de.md**
 
 # Sample Plugin
 Version 1.0.1  
