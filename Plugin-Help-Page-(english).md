@@ -3,7 +3,7 @@ This is an example help page. It needs to be provided in an english localized ve
 * [German](Plugin-Help-Page-(german))
 
 # Sample Plugin
-ver 1.0.1
+Version 1.0.1  
 Classification: Importer
 
 Overview
