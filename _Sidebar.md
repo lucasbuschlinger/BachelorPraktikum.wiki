@@ -3,8 +3,7 @@
 * [Plugin Architecture](Plugin-Architecture)
   * [Interfaces](Interfaces)
   * [Importers](Importers)
-  * Interpreters
-    * [VaultInterpreter](VaultInterpreter)
+  * [Interpreters](Interpreters)
   * Exporters
     * [AbstractExporter](AbstractExporter)
     * [FileExporter](FileExporter)
