@@ -13,7 +13,7 @@ The AbstractFileImporter is an abstract importer class and a subclass of [Abstra
 It declares two functions needed during the import, namely: preprocessingIfNeeded and processImport.  
 Furthermore, it implements the [FileImporter](FileImporter) interface which specifies another function needed by all file importers: importData(String filepath).  
 The purpose of this class is to define functionality needed by all kinds of file importers. Thus, if you want to create your own file based importer plugin, you can use the AbstractFileImporter as a starting point.  
-The JavaDoc of the AbstractFileImporter can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/fileimporter/AbstractFileImporter.html).
+The JavaDoc of the AbstractFileImporter can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/importer/fileimporter/AbstractFileImporter.html).
 
 ### CSVImporter
 
