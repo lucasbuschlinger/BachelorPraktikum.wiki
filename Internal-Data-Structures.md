@@ -1,7 +1,7 @@
 # Overview
 The following data structures are available for internal use within OpenDiabetes:
-* [VaultEntry](#VaultEntry)
-* [SliceEntry](#SliceEntry)
+* [VaultEntry](#vaultentry)
+* [SliceEntry](#sliceentry)
 
 The VaultEntry data structures is the one to use when importing data from arbitrary files, no matter their form, as it is the primary interface to the database. SliceEntry should only be used internally when using an actual slice of data. 
 
