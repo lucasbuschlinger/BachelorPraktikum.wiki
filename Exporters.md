@@ -1,6 +1,6 @@
 Overview
 -----
-Obviously, after processing data and gaining new insight we also want to be able to export data. There are different exporting formats available, however they all have some things in common. For example, every exporter takes data and writes it to a file. In order to keep the project structured and to avoid redundancy we have created multiple abstract exporter classes that support different ways of exporting.  
+Obviously, after processing data and gaining new information we also want to be able to export data. There are different exporting formats available, however they all have some things in common. For example, every exporter takes data and writes it to a file. In order to keep the project structured and to avoid redundancy we have created multiple abstract exporter classes that support different ways of exporting.  
 In the following you can find more information on these classes as well as some tips for creating your own exporters using the existing hierarchy.
 
 ---
