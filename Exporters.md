@@ -5,20 +5,20 @@ In the following you can find more information on these classes as well as some 
 
 ---
 
-## FileExporter
+### FileExporter
 
 The FileExporter is the most abstract exporter class of the OpenDiabetes project. At the moment, all other abstract exporter classes as well as most of the actual exporter plugins inherit from this class. It is also a subclass of AbstractPlugin.  
 The FileExporter declares two functions needed by most of the exporters: writeToFile(final String filepath, final List\<T> data) and prepareData(List\<U> data). It provides an implementation for writeToFile(final String filepath, final List\<T> data) that is useful for exporting files in general. Furthermore, it implements the [Exporter](Exporter) interface which specifies another function needed by all exporters: exportDataToFile(String filepath, List\<U> data).  
 The purpose of this class is to define functionality used by all file exporters.  
 Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/exporter/FileExporter.html).
 
-## CSVFileExporter
+### CSVFileExporter
 
 The CSVFileExporter is a direct, abstract subclass of the FileExporter. It provides a more specific implementation of the function writeToFile(final String filepath, final List\<T> csvEntries) which is fit for exporting [CSVEntries](Data-Structures-for-Exporting#csventry).  
 The purpose of this class is to define functionality used by all CSV based file exporters.  
 Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/exporter/CSVFileExporter.html).
 
-## VaultExporter
+### VaultExporter
 
 The VaultExporter is an abstract subclass of the FileExporter and a direct subclass of the CSVFileExporter. It provides a more specific implementation of the function prepareData(final List\<VaultEntry> data) which converts [VaultEntries](Data-Structures-for-Exporting#vaultentry) to [VaultCSVEntries](Data-Structures-for-Exporting#vaultcsventry).  
 The purpose of this class is to define functionality used by exporter plugins that export VaultCSVEntries as .csv files.  
