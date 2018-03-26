@@ -20,7 +20,7 @@ Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPrakt
 
 ### VaultExporter
 
-The VaultExporter is an abstract subclass of the FileExporter and a direct subclass of the CSVFileExporter. It provides an implementation of the function prepareData(final List\<VaultEntry> data) which converts [VaultEntries](Data-Structures-for-Exporting#vaultentry) to [VaultCSVEntries](Data-Structures-for-Exporting#vaultcsventry).  
+The VaultExporter is an abstract subclass of the FileExporter and a direct subclass of the CSVFileExporter. It provides an implementation of the function prepareData(final List\<VaultEntry> data) which converts [VaultEntries](Internal-Data-Structures#vaultentry) to [VaultCSVEntries](Data-Structures-for-Exporting#vaultcsventry).  
 The purpose of this class is to define functionality used by exporter plugins that export VaultCSVEntries as .csv files.  
 Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/exporter/VaultExporter.html).
 
