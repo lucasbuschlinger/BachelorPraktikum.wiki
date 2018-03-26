@@ -37,18 +37,16 @@ The .properties file should at the very least contain the key compatiblePlugins,
 
 ## Crawler importers
 
-### AbstractCrawlerImporter
-
-The AbstractCrawlerImporter is an abstract importer class and a subclass of [AbstractPlugin](AbstractPlugin).  
-It implements the [CrawlerImporter](CrawlerImporter) interface which specifies a function needed by all crawler importers: importData(String username, String password). What distinguishes the crawler importers from file based importers is that crawler importers get the data from the internet and need to authenticate themselves, while file based importers simply parse local files in order to get data.  
-The purpose of this class is to define functionality needed by all kinds of crawler importers. Thus, if you want to create your own crawler importer plugin, you can use the AbstractCrawlerImporter as a starting point.  
-The JavaDoc of the CrawlerImporter can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/importer/crawlerimporter/CrawlerImporter.html).
+What distinguishes crawler importers from file based importers is that crawler importers get the data from the internet and need to authenticate themselves, while file based importers simply parse local files in order to get data.  
+There is currently no need for an abstract crawler importer class, however there is an interface named [CrawlerImporter](CrawlerImporter). It declares a function that is needed by all crawler importers: importData(String username, String password).  
+You can find the CrawlerImporter interface's JavaDoc [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/importer/crawlerimporter/CrawlerImporter.html).
 
 -----
 
-All crawler importers need to
+If you want to create your own crawler importer, it will need to
 
-* implement the CrawlerImporter interface
+* be a subclass of [AbstractPlugin](AbstractPlugin)
+* implement the [CrawlerImporter](CrawlerImporter) interface
 * provide an implementation for the function importData(String username, String password)
 * provide an implementation for all other abstract functions / functions declared in the implemented interfaces
 * have a .properties file.
