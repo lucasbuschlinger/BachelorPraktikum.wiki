@@ -4,11 +4,7 @@
   * [Interfaces](Interfaces)
   * [Importers](Importers)
   * [Interpreters](Interpreters)
-  * Exporters
-    * [AbstractExporter](AbstractExporter)
-    * [FileExporter](FileExporter)
-    * [CSVFileExporter](CSVFileExporter)
-    * [VaultExporter](VaultExporter)
+  * [Exporters](Exporters)
 * [Data Structures](Data-Structures)
   * [Internal Data Structures](Internal-Data-Structures)
   * [Data Structures for Exporting](Data-Structures-for-Exporting)
