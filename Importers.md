@@ -20,7 +20,7 @@ The JavaDoc of the AbstractFileImporter can be found [here](https://lucasbuschli
 The CSVImporter is an abstract subclass of the AbstractFileImporter.  
 It provides an implementation for the function processImport, which it inherits from the AbstractFileImporter.  
 The purpose of this class is to define functionality needed by importers that are based on CSV files. If you want to create a plugin that imports data from a CSV file, extending the CSVImporter is a good idea.  
-The JavaDoc of the CSVImporter can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/fileimporter/CSVImporter.html).
+The JavaDoc of the CSVImporter can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/importer/fileimporter/CSVImporter.html).
 
 -----
 
