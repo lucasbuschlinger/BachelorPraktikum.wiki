@@ -12,8 +12,7 @@ There are currently importers to import from CSV and Json based data.
 Especially for the CSV based importers there are several abstract classes which implement functionality used by multiple importers.
 
 ### Exporter
-Exporter plugins have the task to either query data from the associated database or data they are given to.
-There currently are exporters of the following kinds:
+Exporter plugins have the task to either query data from the associated database or data they are given to. Currently there are exporters of the following kinds:
 - To export data similar to VaultEntries to easily import them into other instances of OpenDiabetes
 - To export data as a database dump
 - To export only a slice of the data as CSV entries
