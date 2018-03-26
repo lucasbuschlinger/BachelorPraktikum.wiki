@@ -14,7 +14,7 @@ Once one has checked the general and more specific interfaces, the next step are
 Creating a new plugin, one has to choose the category (Importer, Interpreter and Exporter). According to which basic type the plugin refers to, there are already interfaces which provide functionality for the specific types. Proceeding from this, abstract classes have to be examined as the next step.
 
 ## Creating an interface :
-One may create an interface if a new type required and does not exists yet. It extends from one of the three basic existing types, Importer, Interpreter, Exporter.
+One may create an interface if a new type required and does not exists yet. It extends from one of the three basic existing types, Importer, Interpreter, Exporter.?!
 
 
 
