@@ -21,4 +21,3 @@ The exporters also share several abstract classes from which they inherit functi
 
 ### Interpreters
 Interpreter plugins sit in between the importer plugins and the database. Their task is to find related entries and notice them. This is useful for later applied machine learning and data mining.
-These have yet to be implemented.
