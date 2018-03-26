@@ -1,3 +1,8 @@
+# Bootstrap project
+
+In order to make it easier for you to see how the structure works and not to start from scratch we setup a bootstrap project which you can use as a starting point for your plugin. The project can be found here: https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial
+
+
 # Basics
 As defined by [PF4J](https://github.com/decebals/pf4j) the important parts for plugins are  
 a) `ExtensionPoint`  
