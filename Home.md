@@ -4,7 +4,7 @@ This wiki contains info on the following topics:
 - [Creating Plugins](Creating-Plugins)
 - [Plugin Architecture](Plugin-Architecture)
 - [Data Structures](Data-Structures)
-- [Dependencies](Dependencies)
+- [Dependencies](Dependencies)  
 ... and many more!
 
 Be sure to checkout the [Getting started Guide](Getting-started) first
