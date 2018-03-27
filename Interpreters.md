@@ -17,4 +17,4 @@ If you decided that you want to use the VaultInterpreter as base class, your plu
 * provide an implementation for all other abstract functions / functions declared in the implemented interfaces
 * have a .properties file.
 
-The .properties file should at the very least contain the key compatiblePlugins, which is used to determine which other plugins are compatible with it. If needed, you can further configure your interpreter plugin in its .properties file by adding more options.
+The .properties file should at the very least contain the key compatiblePlugins, which is used to determine which other plugins are compatible with it. If needed, you can further configure your interpreter in its .properties file by adding more options.
