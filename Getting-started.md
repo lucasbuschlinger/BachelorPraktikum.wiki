@@ -1,8 +1,8 @@
-# Download 
+## Download 
 
 Download the latest version of the project directly from [GitHub](https://github.com/lucasbuschlinger/BachelorPraktikum/archive/master.zip)
 
-# Setting up the project
+## Setting up the project
 
 The project was setup using [IntelliJ IDEA](https://www.jetbrains.com/idea/) which is recommended to use, but the internal build system that is used (Ant) makes it possible to integrate the project in almost any common IDE like [NetBeans](https://netbeans.org/) or [Eclipse](https://eclipse.org/getting_started/). 
 
@@ -17,7 +17,7 @@ The guide covers how to setup the project using [IntelliJ IDEA](https://www.jetb
 
 4. Finally, you have to set the project's SDK under File > Project Structure... > Project. The targets can be executed by simply double clicking them.
 
-# Further steps
+## Further steps
 
 You now have a working OpenDiabetes project setup on your machine. The following topics guide to documents that will help you on different tasks in the project: 
 
