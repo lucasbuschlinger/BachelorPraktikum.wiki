@@ -7,4 +7,4 @@ This wiki contains information on the following topics:
 - [Dependencies](Dependencies)  
 ... and many more!
 
-Be sure to checkout the [Getting started Guide](Getting-started) first
+Be sure to checkout the [Getting started guide](Getting-started) first
