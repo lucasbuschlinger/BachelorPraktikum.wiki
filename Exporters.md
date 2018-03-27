@@ -15,7 +15,7 @@ Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPrakt
 ### CSVFileExporter
 
 The CSVFileExporter is a direct, abstract subclass of the FileExporter. It provides a more specific implementation of the function writeToFile(final String filepath, final List\<T> csvEntries) which is fit for exporting [CSVEntries](Data-Structures-for-Exporting#csventry).  
-The purpose of this class is to define functionality used by all CSV based file exporters.  
+The purpose of this class is to define functionality used by all CSV-based file exporters.  
 Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/exporter/CSVFileExporter.html).
 
 ### VaultExporter
