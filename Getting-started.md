@@ -1,6 +1,6 @@
 ## Download 
 
-Download the latest version of the project directly from [GitHub](https://github.com/lucasbuschlinger/BachelorPraktikum/archive/master.zip)
+Either download the latest version of the source code [here (GitHub)]((https://github.com/lucasbuschlinger/BachelorPraktikum/archive/master.zip)) or clone the git repository from GitHub.
 
 ## Setting up the project
 
