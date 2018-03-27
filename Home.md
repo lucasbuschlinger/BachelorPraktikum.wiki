@@ -1,8 +1,10 @@
 # Welcome to the wiki for OpenDiabetes!
 
 This wiki contains info on the following topics:
-- Using the OpenDiabetes Engine
-- Creating new Plugins for already existing types of plugins
-- Creating totally new types of plugins
-- The plugins architecture
-- The dependencies needed
+- [Creating Plugins](Creating-Plugins)
+- [Plugin Architecture](Plugin-Architecture)
+- [Data Structures](Data-Structures)
+- [Dependencies](Dependencies)
+... and many more!
+
+Be sure to checkout the [Getting started Guide](Getting-started) first
