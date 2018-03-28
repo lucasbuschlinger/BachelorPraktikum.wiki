@@ -8,7 +8,7 @@ After the plugins are loaded with their default configuration, a compatibility m
 You can retrieve plugins of a specific type with getPluginsOfType, for example OpenDiabetesPlugin (all available plugins), Importer (for all importers), or CSVImporter(for CSVImporters only). There is also a similar function called getPluginIDsOfType which returns the names of the plugins instead. 
 
 ## Conversion help
-There are also multiple functions that help you convert plugins to their name and vice versa. For example, the function getPluginFromString can be used to get a plugin class from its name.
+There are also multiple functions that help you convert plugins to their name and vice versa. For example, the function getPluginFromString can be used to get a plugin's class from its name.
 
 ## Retrieving the help page of a plugin
 Getting the help file of a plugin is decoupled from the plugin itself and managed completely by the PluginManager. You can use getHelpFilePath to get the path to a plugin's help file.
