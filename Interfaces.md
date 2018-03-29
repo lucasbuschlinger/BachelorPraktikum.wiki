@@ -1,20 +1,53 @@
-# Interfaces
+Overview
+-----
+The OpenDiabetes project contains many different classes used for many different things, whether it's importing data in various formats, interpreting data in certain ways or exporting different parts of the processed data.  
+However, they all have some things in common, which is why we created interfaces that define some of the things certain subsets of all plugins need to do.  
+In the following you can find more information on these interfaces.
 
-## Overview
-Interfaces define the existing types of plugin and are on top of the plugin hierarchy. They can be found in the base package. An interface conduces the most general form of each plugin and thus, declares all methods that are shared by all plugins of this type. Interfaces extend ExtensionPoint as defined in PF4J (@link).
-One chooses an interface as a starting point, thereby interfaces may extend lower level interfaces, hence a better specification is possible. According to which type of data, it can be easier to choose one of the provided interfaces which already extends lower, more general?! specific interfaces.
-Once one has checked the general and more specific interfaces, the next step are the abstract classes inheriting from the interfaces. Furthermore, it must be considered one thing. Every plugin descents from the AbstractPlugin which extends the interface OpenDiabetesPlugin. So, the Importer, Exporter and Interpreter Interface have to extends OpenDiabetesPlugin as well.
+---
 
-## Currently provided interfaces:
-[Importer](insertlinktoVEhere)   
-[Exporter](insertlinktoVEhere)   
-[Interpreter](insertlinktoVEhere)   
+## General interfaces implemented by all plugins
 
-## How to use interfaces to create a new plugin:
-Creating a new plugin, one has to choose the category (Importer, Interpreter and Exporter). According to which basic type the plugin refers to, there are already interfaces which provide functionality for the specific types. Proceeding from this, abstract classes have to be examined as the next step.
+### OpenDiabetesPlugin
 
-## Creating an interface :
-One may create an interface if a new type required and does not exists yet. It extends from one of the three basic existing types, Importer, Interpreter, Exporter.?!
+The OpenDiabetesPlugin is the most general interface there is. It defines some things that every plugin, no matter if importer, interpreter or exporter, needs.  
+First of all, one thing every plugin needs is a way to log its messages so you can read the potential warnings that might occur. This is what LOG is for.  
+Secondly, there's the function loadConfiguration(Properties configuration), which is used to load the configuration options of plugins from their .properties files.  
+Then there's the function getListOfCompatiblePluginIDs(), which is used to get all plugins that are compatible with the calling one.  
+Finally, the OpenDiabetesPlugin defines the interface StatusListener and the function called registerStatusCallback(StatusListener listener). The point of StatusListeners is to allow the GUI to notice when a plugin's status updates. This is used in the [AbstractPlugin](AbstractPlugin)'s function notifyStatus, which in turn is used multiple times during every import and export process as well as during interpretation.  
+You can find the OpenDiabetesPlugin's JavaDoc [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/common/OpenDiabetesPlugin.html).
 
+---
 
+## Interfaces implemented by subsets of all plugins
 
+Unlike the OpenDiabetesPlugin, the following interfaces are not used by every single plugin, as they define more specific functionality that only some types of plugins need.
+
+### Importer
+
+The Importer is a general importer interface. It extends OpenDiabetesPlugin and ExtensionPoint, which is required by PF4J in order for plugins to work. Currently, no actual importer directly implements this interface, as the importers are split up in two types: File-based importers and crawler importers. There is a subinterface for each of these types as well.  
+The Importer's JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/importer/Importer.html).
+
+### FileImporter
+
+The FileImporter is a subinterface of Importer and declares the function importData(String filePath), which every file importer needs during its import process.  
+Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/importer/fileimporter/FileImporter.html).
+
+### CrawlerImporter
+
+The CrawlerImporter is a subinterface of Importer and declares the function importData(String username, String password), which every crawler importer needs during its import process.  
+Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/importer/crawlerimporter/CrawlerImporter.html).
+
+---
+
+### Interpreter
+
+The Interpreter is a general interpreter interface. It extends OpenDiabetesPlugin and ExtensionPoint, which is required by PF4J in order for plugins to work. Currently, every interpreter implements this interface and needs to provide an implementation for init(VaultDAO database) and interpret(List\<VaultEntry> input).  
+Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/interpreter/Interpreter.html).
+
+---
+
+### Exporter
+
+The Exporter is a general exporter interface. It extends OpenDiabetesPlugin and ExtensionPoint, which is required by PF4J in order for plugins to work. Currently, every exporter implements this interface and needs to provide an implementation for exportDataToFile(String filepath, List\<U> data).  
+Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/exporter/Exporter.html).
