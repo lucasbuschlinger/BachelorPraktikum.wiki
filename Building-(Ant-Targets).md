@@ -10,7 +10,7 @@ Simply run `ant build-base` or execute the target from within an IDE. The compil
 
 ## plugin
 This target builds all plugins, who's source code is located in the [`plugins`](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/plugins/de/opendiabetes/vault/plugin) folder. For information on how to write plugin see the [Creating Plugins](Creating-Plugins) article. Plugins will be build as ZIP archives containing all compiled source files, the properties files and the plugin's libraries.  
-Simply run `ant plugin` or execute the target from within an IDE. The build plugins will then reside inside the `export` folder.
+Simply run `ant plugin` or execute the target from within an IDE. The built plugins will then reside inside the `export` folder.
 
 ## clean
 This target cleans the working directory by cleaning all folders containing production results, namely the `out`, `plugins_out` and `export` folders. This may come in handy, if the source code has been changed and compilation fails (for example _missing classes_ errors).  
