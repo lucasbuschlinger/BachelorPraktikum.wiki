@@ -21,6 +21,7 @@ If you want to create your own file based importer plugin, you can use the Abstr
 ```java
 protected List<VaultEntry> processImport(InputStream fileInputStream, String filenameForLogging);
 protected boolean loadPluginSpecificConfiguration(Properties configuration);
+protected void preprocessingIfNeeded(final String filePath); //optional
 ```
 
 Additionally, note that all plugins have to provide a help.md, <pluginid>.properties and a plugin.properties file.
