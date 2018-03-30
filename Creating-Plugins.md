@@ -67,7 +67,7 @@ public class MagicPlugin extends Plugin {
    }
 }
 ```
-Be aware that only methods declared in the Interface/abstract Class will be accessible when loading the Plugin. _TODO: EXPLAIN_
+Be aware that only methods declared in the Interface/abstract Class will be accessible when loading the Plugin as the specific implementation details cannot be known in advance.
 
 In order for PF4J to find the plugin when wanting to use it there has to be a `plugin.properties` in every package implementing an actual plugin. This file is used by the `PluginManager` and with it by the `PluginClassLoader` to find the class containing the implemented plugin.  
 Thus any package containing an implementation of a plugin has to look like this:
