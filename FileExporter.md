@@ -1,3 +1,5 @@
+**deprecated**
+see [Exporters][Exporters]
 Overview
 -----
 The FileExporter is an abstract subclass of the [AbstractExporter](AbstractExporter). The FileExporter provides an implementation for some of the functions it inherits from the AbstractExporter, namely: exportDataToFile, writeToFile and prepareData.  
