@@ -1,6 +1,7 @@
 # Boilerplate project
 
 In order to make it easier for you and you don't have to start from scratch we setup a bootstrap project which you can use as a starting point for your plugin. The project can be found here: https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial
+Make sure to have a look on the [uml diagram](Plugin-hierarchy) of the plugins aswell.
 
 ***
 ## Implementing new Importer Plugins
@@ -11,7 +12,7 @@ There are already some abstract classes implementing functionality shared by mul
 - The CSVImporter, for importing CSV based data
 - The CrawlerImporter
 
-All abstract importer classes are located [here](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/src/de/opendiabetes/vault/plugin/importer), it may be useful to check them prior to implementing new plugins. Also see the [uml diagram](Plugin-hierarchy) of the plugin structure.
+All abstract importer classes are located [here](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/src/de/opendiabetes/vault/plugin/importer), it may be useful to check them prior to implementing new plugins.
 
 To get started writing your own Importer for OpenDiabetes check out this step by step [tutorial](https://github.com/lucasbuschlinger/BachelorPraktikum/wiki/Creating-your-own-Importer).
 
