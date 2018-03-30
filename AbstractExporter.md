@@ -13,9 +13,10 @@ In order to create your own exporter plugin you need to adhere to the above-ment
 
 * implement the Exporter interface
 * provide an implementation for the functions setEntries(List<?> entries) and exportDataToFile(String filepath, List<VaultEntry> data)
-* provide an implementation for all other abstract functions / functions declared in the implemented interfaces
-* have a .properties file.
+* have a plugin.properties file.
+* have a help.md file
+* have a <pluginid>.properties file
 
-The .properties file should at the very least contain the key compatiblePlugins, which is used to determine which other plugins are compatible with it. If needed, you can further configure your exporter plugin in its .properties file by adding more options.
+The <pluginid>.properties file should at the very least contain the key compatiblePlugins, which is used to determine which other plugins are compatible with it. If needed, you can further configure your exporter plugin in its <pluginid>.properties file by adding more options.
 
 You are encouraged to take advantage of the existing hierarchy in order to save yourself work and to keep the project structured. Take a look at the other abstract exporter classes in order to determine which one fits your plugin best.
