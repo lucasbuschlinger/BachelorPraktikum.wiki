@@ -2,7 +2,7 @@ Overview
 -----
 The OpenDiabetes project contains many different classes used for many different things, whether it's importing data in various formats, interpreting data in certain ways or exporting different parts of the processed data.  
 However, they all have some things in common, which is why we created interfaces that define some of the things certain subsets of all plugins need to do.  
-In the following you can find more information on these interfaces.
+In the following sections you can find more information on these interfaces.
 
 ---
 
