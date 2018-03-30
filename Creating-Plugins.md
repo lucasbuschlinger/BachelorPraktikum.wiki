@@ -13,7 +13,7 @@ There are already some abstract classes implementing functionality shared by mul
 - The CSVImporter, for importing CSV based data
 - The CrawlerImporter
 
-All abstract importer classes are located [here](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/src/de/opendiabetes/vault/plugin/importer), it may be useful to check them prior to implementing new plugins.
+All abstract importer classes are located [here](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/src/de/opendiabetes/vault/plugin/importer), it may be useful to check them prior to implementing new importers.
 
 To get started writing your own Importer for OpenDiabetes check out this step by step [tutorial](https://github.com/lucasbuschlinger/BachelorPraktikum/wiki/Creating-your-own-Importer).
 
@@ -25,8 +25,7 @@ As with the importers there are already some abstract classes implementing funct
 - The [FileExporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/exporter/FileExporter.java)
 - The [CSVFileExporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/exporter/CSVFileExporter.java), for exporting to CSV based files
 
-And again, as with the importers, it is absolutely mandatory to adhere to the plugin structure. This means that any plugin for exporting data belongs inside of the [...plugin.exporter](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/plugins/de/opendiabetes/vault/plugin/exporter) package and **must** be placed there. 
-
+All abstract exporter classes are located [here](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/plugins/de/opendiabetes/vault/plugin/exporter), it may be useful to check them prior to implementing new exporters.
 
 ## Plugin Help page
 Each plugin needs a help file which will be displayed in the OpenDiabetes GUI. This help page consists of basic information about the plugin for example the version, dependencies to other plugins and configuration options.
