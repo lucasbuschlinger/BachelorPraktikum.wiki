@@ -1,3 +1,5 @@
+At some point you maybe want to create a new plugin type that is not a subclass of Importers/Exporters/Interpreters. The structure of OpenDiabetes which uses [PF4J](https://github.com/decebals/pf4j) for it's plugin management allows you to easily accommodate this case by defining a so-called Extension Point.  
+
 As defined by [PF4J](https://github.com/decebals/pf4j) the important parts for plugins are  
 a) `ExtensionPoint`  
 b) `Extension`  
