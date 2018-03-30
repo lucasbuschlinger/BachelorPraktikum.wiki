@@ -1,5 +1,6 @@
 Overview
 -----
+**REFACTORED**
 The AbstractExporter is the most abstract exporter class of the OpenDiabetes project. At the moment, all other abstract exporter classes as well as most of the actual exporter plugins inherit from this class. It is also a subclass of [AbstractPlugin](AbstractPlugin).  
 The AbstractExporter declares two functions needed by most of the exporters: writeToFile and prepareData. 
 Furthermore, it implements the [Exporter](Exporter) interface which specifies two more functions needed by all exporters: setEntries and exportDataToFile.
