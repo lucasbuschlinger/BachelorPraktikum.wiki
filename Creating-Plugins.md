@@ -21,9 +21,9 @@ To get started writing your own Importer for OpenDiabetes check out this step by
 ## Implementing new Exporter Plugins
 If you want to implement new exporter plugins you have to implement the [Exporter Interface](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/exporter/Exporter.java) as it is OpenDiabetes' `ExtensionPoint` for export functionality.  
 As with the importers there are already some abstract classes implementing functionality shared by multiple plugins:
-- The [AbstractExporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/exporter/AbstractExporter.java)
-- The [FileExporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/exporter/FileExporter.java)
-- The [CSVFileExporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/exporter/CSVFileExporter.java), for exporting to CSV based files
+- The AbstractExporter
+- The FileExporter
+- The CSVFileExporter, for exporting to CSV based files
 
 All abstract exporter classes are located [here](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/plugins/de/opendiabetes/vault/plugin/exporter), it may be useful to check them prior to implementing new exporters.
 
