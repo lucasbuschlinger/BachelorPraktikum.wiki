@@ -1,5 +1,5 @@
 # Decide where to start
-Writing a new Importer is an easy task. To do so you must write a Plugin extending the Importer Interface. There are two options to continue:
+Writing a new Importer is an easy task. To do so you must write a plugin extending the Importer Interface. There are two options to continue:
 1. Implement the Importer Interface from Scratch ([project ready to use, interface only]())
 2. Use one of the existing abstractions **AbstractImporter** --> **FileImporter** --> **CSVImporter** ([project ready to use, containing abstract classes](https://github.com/Magnusgaertner/OpenDiabetesImporterPlugin))
 
