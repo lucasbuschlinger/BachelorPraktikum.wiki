@@ -18,7 +18,6 @@ What you have to implement:
     protected boolean loadPluginSpecificConfiguration(Properties configuration)
 ```
 
-```
 ### CSVImporter
 If you are going to import CSV data this is your starting point. 
 What you have to implement:
