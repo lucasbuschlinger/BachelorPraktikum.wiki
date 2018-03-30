@@ -23,7 +23,7 @@ protected List<VaultEntry> processImport(InputStream fileInputStream, String fil
 protected boolean loadPluginSpecificConfiguration(Properties configuration);
 ```
 
-Additionally, note that all plugins it have to provide a help.md, <pluginid>.properties and a plugin.properties file.
+Additionally, note that all plugins have to provide a help.md, <pluginid>.properties and a plugin.properties file.
 
 You are encouraged to take advantage of the existing hierarchy in order to save yourself work and to keep the project structured. Take a look at the other abstract importer classes in order to determine which one fits your plugin best.
 
