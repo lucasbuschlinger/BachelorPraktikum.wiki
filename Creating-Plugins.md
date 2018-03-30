@@ -95,9 +95,9 @@ plugin.version=1.0.0
 ## Implementing new Importer Plugins
 If you want to implement new importer plugins you have to implement the [Importer Interface](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/Importer.java) as it is OpenDiabetes' `ExtensionPoint` for import functionality.  
 There are already some abstract classes implementing functionality shared by multiple importer plugins:
-- The [AbstractImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/importer/AbstractImporter.java)
-- The [FileImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/importer/FileImporter.java)
-- The [CSVImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/importer/CSVImporter.java), for importing CSV based data
+- The [AbstractFileImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/importer/fileimporter/AbstractFileImporter.java)
+- The [FileImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/importer/fileimporter/FileImporter.java)
+- The [CSVImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/plugins/de/opendiabetes/vault/plugin/importer/fileimporter/CSVImporter.java), for importing CSV based data
 
 It may be useful to check them prior to implementing new plugins.
 
