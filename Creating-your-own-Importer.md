@@ -1,7 +1,8 @@
 # Decide where to start
 Writing a new Importer is an easy task. To do so you must write a plugin extending the Importer Interface. There are two options to continue:
 1. Implement either the **FileImporter** or **CrawlerImporter** interface from scratch
-2. Use one of the existing abstractions **AbstractFileImporter** -->  **CSVImporter** ([project ready to use, containing abstract classes](https://github.com/Magnusgaertner/OpenDiabetesImporterPlugin))
+2. Use one of the existing abstractions **AbstractFileImporter** -->  **CSVImporter**
+
 Either way it is recommended to start with this easy to start [project](https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial).
 
 ## Explaining the abstractions
