@@ -10,8 +10,8 @@
   * [Internal Data Structures](Internal-Data-Structures)
   * [Data Structures for Exporting](Data-Structures-for-Exporting)
 * [Creating Plugins](Creating-Plugins)
-  * [Creating an Importer](Creating-Plugins#implementing-new-importer-plugins)
-  * [Creating an Exporter](Creating-Plugins#implementing-new-exporter-plugins)
+  * [Creating an Importer](Creating-your-own-Importer)
+  * [Creating an Exporter](Creating-your-own-Exporter)
   * [Creating other plugins](Creating-plugins-of-other-types)
 * Plugin Help Pages
   * [English](Plugin-Help-Page-(english))
