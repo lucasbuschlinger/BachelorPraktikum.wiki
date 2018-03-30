@@ -69,7 +69,7 @@ public class MagicPlugin extends Plugin {
 ```
 Be aware that only methods declared in the Interface/abstract Class will be accessible when loading the plugin as the specific implementation details cannot be known in advance.
 
-In order for our ant build script //TODO link to find the plugin there has to be a `plugin.properties` in every package implementing an actual plugin. This file is used by the PF4J `PluginManager` and with it by the `PluginClassLoader` to find the class containing the implemented plugin.  
+In order for our [ant build script](Building-(Ant-Targets)) to find the plugin there has to be a `plugin.properties` in every package implementing an actual plugin. This file is used by the PF4J `PluginManager` and with it by the `PluginClassLoader` to find the class containing the implemented plugin.  
 Thus any package containing an implementation of a plugin has to look like this:
 ```
 package
