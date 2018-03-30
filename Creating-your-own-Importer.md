@@ -3,7 +3,7 @@ Writing a new Importer is an easy task. To do so you must write a plugin extendi
 1. Implement either the **FileImporter** or **CrawlerImporter** interface from scratch
 2. Use one of the existing abstractions **AbstractFileImporter** -->  **CSVImporter**
 
-Either way it is recommended to start with the[Boilerplate project](https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial).
+Either way it is recommended to start with the [Boilerplate project](https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial).
 
 ## Explaining the abstractions
 ### No abstraction (implementing the [Importer Interface](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/Importer.java))
