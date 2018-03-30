@@ -11,7 +11,7 @@ There are already some abstract classes implementing functionality shared by mul
 - The CSVImporter, for importing CSV based data
 - The CrawlerImporter
 
-All abstract importer classes are located [here](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/src/de/opendiabetes/vault/plugin/importer), it may be useful to check them prior to implementing new plugins.Also see the [uml diagram](Plugin hierarchy) of the plugin structure.
+All abstract importer classes are located [here](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/src/de/opendiabetes/vault/plugin/importer), it may be useful to check them prior to implementing new plugins.Also see the [uml diagram](Plugin-hierarchy) of the plugin structure.
 
 To get started writing your own Importer for OpenDiabetes check out this step by step [tutorial](https://github.com/lucasbuschlinger/BachelorPraktikum/wiki/Creating-your-own-Importer).
 
