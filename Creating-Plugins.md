@@ -34,6 +34,6 @@ In order to have a streamlined documentation about plugins you can find a templa
 * [German](Plugin-Help-Page-(german))
 
 
-# Creating plugins of other types
+## Creating plugins of other types
 At some point you may want to create a new plugin type that is not a subclass of Importers/Exporters/Interpreters. 
 For this case please checkout the corresponding [Wiki page](Creating-plugins-of-other-types) where [PF4J](https://github.com/decebals/pf4j)'s plugin  system is explained and how it is used in OpenDiabetes.
