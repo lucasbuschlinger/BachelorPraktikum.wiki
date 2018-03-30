@@ -1,7 +1,8 @@
 # Boilerplate project
 
 In order to make it easier for you and you don't have to start from scratch we setup a bootstrap project which you can use as a starting point for your plugin. The project can be found here: https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial
-Make sure to have a look on the [uml diagram](Plugin-hierarchy) of the plugins aswell.
+
+Make sure to have a look on the [uml diagram](Plugin-hierarchy) of the plugins as well.
 
 ***
 ## Implementing new Importer Plugins
