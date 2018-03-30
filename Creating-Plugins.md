@@ -15,7 +15,7 @@ There are already some abstract classes implementing functionality shared by mul
 
 All abstract importer classes are located [here](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/src/de/opendiabetes/vault/plugin/importer), it may be useful to check them prior to implementing new importers.
 
-To get started writing your own Importer for OpenDiabetes check out this step by step [tutorial](https://github.com/lucasbuschlinger/BachelorPraktikum/wiki/Creating-your-own-Importer).
+To get started writing your own Importer for OpenDiabetes check out this step by step [tutorial](Creating-your-own-Importer).
 
 ***
 ## Implementing new Exporter Plugins
@@ -26,6 +26,8 @@ As with the importers there are already some abstract classes implementing funct
 - The CSVFileExporter, for exporting to CSV based files
 
 All abstract exporter classes are located [here](https://github.com/lucasbuschlinger/BachelorPraktikum/tree/master/plugins/de/opendiabetes/vault/plugin/exporter), it may be useful to check them prior to implementing new exporters.
+
+To get started writing your own Importer for OpenDiabetes check out this step by step [tutorial](Creating-an-Exporter).
 
 ## Plugin Help page
 Each plugin needs a help file which will be displayed in the OpenDiabetes GUI. This help page consists of basic information about the plugin for example the version, dependencies to other plugins and configuration options.
