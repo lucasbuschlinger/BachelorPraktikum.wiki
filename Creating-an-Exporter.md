@@ -1,4 +1,4 @@
-Before you can begin writing a new Exporter plugin it is good to clarify in advance what are the basic operations which the Exporter plugin does and which provided functionality it can implement and use from the existing OpenDiabetes Exporter system.
+Before you can begin writing a new Exporter plugin it is good to clarify in advance what the basic operations are which the Exporter plugin does and which provided functionality it can implement and use from the existing OpenDiabetes Exporter system.
 
 1. Plugin exports CSV type of file: See [CSVFileExporter](Exporters#csvfileexporter)
 
