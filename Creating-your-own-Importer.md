@@ -10,7 +10,7 @@ Either way it is recommended to start with this easy to start [project](https://
 This is the most generic point to start. Currently Importers are split into the two direct descendant interfaces namely [FileImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/fileimporter/FileImporter.java) and [CrawlerImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/crawlerimporter/CrawlerImporter.java) which should be implemented instead of the Importer interface itself.
 
 ### AbstractFileImporter (FileImporter)
-The [AbstractFileImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/fileimporter/AbstractFileImporter.java) handles Files for you and gives you an InputStream instead.
+The [AbstractFileImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/fileimporter/AbstractFileImporter.java) handles files for you and gives you an InputStream instead.
 What you have to implement:
 ```java
     protected List<VaultEntry> processImport(InputStream fileInputStream, String filenameForLogging);
