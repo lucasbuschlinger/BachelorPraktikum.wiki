@@ -5,7 +5,7 @@ Writing a new Importer is an easy task. To do so you must write a plugin extendi
 
 ## Explaining the abstractions
 ### No abstraction (implementing the [Importer Interface](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/Importer.java))
-This is the most generic point to start.
+This is the most generic point to start. Currently Importers are split into the two direct descendant interfaces namely [FileImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/fileimporter/FileImporter.java) and [CrawlerImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/crawlerimporter/CrawlerImporter.java)
 
 ### AbstractImporter
 The [AbstractImporter]() provides some protected fields that are generally useful as you import data. Moreover, 
