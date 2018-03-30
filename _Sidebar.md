@@ -12,7 +12,7 @@
 * [Creating Plugins](Creating-Plugins)
   * [Creating an Importer](Creating-Plugins#implementing-new-importer-plugins)
   * [Creating an Exporter](Creating-Plugins#implementing-new-exporter-plugins)
-  * [Creating other plugins](Creating-Plugins#creating-plugins-of-other-types)
+  * [Creating other plugins](Creating-plugins-of-other-types)
 * Plugin Help Pages
   * [English](Plugin-Help-Page-(english))
   * [German](Plugin-Help-Page-(german))
