@@ -1,5 +1,6 @@
 # Contents
 * [Home](Home)
+* [Getting Started](Getting-started)
 * [Plugin Architecture](Plugin-Architecture)
   * [Interfaces](Interfaces)
   * [Importers](Importers)
