@@ -1,0 +1,1 @@
+![hierarchy of abstract plugin classes](https://i.imgur.com/3D2xvZ1.png)
