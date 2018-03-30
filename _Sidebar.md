@@ -13,6 +13,7 @@
 * Plugin Help Pages
   * [English](Plugin-Help-Page-(english))
   * [German](Plugin-Help-Page-(german))
+* [Using the Plugins - OpenDiabetesPluginManager](Using-the-Plugins-‐-OpenDiabetesPluginManager)
 * [Dependencies](Dependencies)
 * [Building (Ant-Targets)](Building-(Ant-Targets))
 * [JavaDoc](JavaDoc)
