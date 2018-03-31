@@ -1,4 +1,6 @@
-Before you can begin writing a new Exporter plugin it is good to clarify in advance what the basic operations are which the Exporter plugin does and which provided functionality it can implement and use from the existing OpenDiabetes Exporter system.
+Before you begin writing a new exporter plugin, it is a good idea to clarify in advance which basic operations the exporter plugin needs to do and which provided functionality it can implement and use from the existing OpenDiabetes exporter system.
+
+
 
 1. Plugin exports CSV type of file: See [CSVFileExporter](Exporters#csvfileexporter)
 
@@ -6,7 +8,7 @@ Before you can begin writing a new Exporter plugin it is good to clarify in adva
 
 3. Plugin exports VaultCSVEntries: See [VaultExporter](Exporters#vaultexporter)
 
-4. None of the above: Checkout the [Exporter Interface](https://lucasbuschlinger.github.io/BachelorPraktikum/) in the JavaDoc documentation
+4. None of the above: Check out the [Exporter](Interfaces#exporter) interface
 
 It is recommended to start with the [Boilerplate project](https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial).
 
