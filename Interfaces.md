@@ -14,7 +14,7 @@ The OpenDiabetesPlugin is the most general interface there is. It defines some t
 First of all, one thing every plugin needs is a way to log its messages so you can read the potential warnings that might occur. This is what `LOG` is for.  
 Secondly, there's the function `loadConfiguration(Properties configuration)`, which is used to load the configuration options of plugins from their .properties files.  
 Then there's the function `getListOfCompatiblePluginIDs()`, which is used to get all plugins that are compatible with the calling one.  
-Finally, the OpenDiabetesPlugin defines the interface StatusListener and the function called `registerStatusCallback(StatusListener listener)`. The point of StatusListeners is to allow the GUI to notice when a plugin's status updates. This is used in the [AbstractPlugin](AbstractPlugin)'s function `notifyStatus`, which in turn is used multiple times during every import and export process as well as during interpretation.  
+Finally, the OpenDiabetesPlugin defines the interface StatusListener and the function called `registerStatusCallback(StatusListener listener)`. The point of StatusListeners is to allow the GUI to notice when a plugin's status updates. This is used in the [AbstractPlugin](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/common/AbstractPlugin.html)'s function `notifyStatus`, which in turn is used multiple times during every import and export process as well as during interpretation.  
 You can find the OpenDiabetesPlugin's JavaDoc [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/common/OpenDiabetesPlugin.html).
 
 ---
