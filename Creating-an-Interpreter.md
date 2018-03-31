@@ -1,4 +1,4 @@
-Before you begin writing a new interpreter plugin, it is a good idea to clarify in advance which basic operations the interpeter plugin needs to and which provided functionality it can implement and use from the existing OpenDiabetes interpeter system.
+Before you begin writing a new interpreter plugin, it is a good idea to clarify in advance which basic operations the interpeter plugin needs to do and which provided functionality it can implement and use from the existing OpenDiabetes interpeter system.
 
 1. Plugin needs access to the database: See [VaultInterpeter](Interpreters#vaultinterpreter)
 
