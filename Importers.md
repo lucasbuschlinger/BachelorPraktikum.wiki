@@ -9,7 +9,7 @@ In the following, you can get more information on each of the abstract importer 
 
 ### AbstractFileImporter
 
-The AbstractFileImporter is an abstract importer class and a subclass of [AbstractPlugin](AbstractPlugin).  
+The AbstractFileImporter is an abstract importer class and a subclass of [AbstractPlugin](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/common/AbstractPlugin.html).  
 It declares two functions needed during the import, namely: `preprocessingIfNeeded(final String filepath)` and `processImport(InputStream fileInputStream, String filenameForLogging)`, though the former is deprecated and should not be used anymore.  
 The AbstractFileImporter also implements the [FileImporter](Interfaces#fileimporter) interface which specifies another function needed by all file importers: `importData(String filepath)`. As the import process is the same at its core for all file importers, the AbstractFileImporter also provides an implementation for `importData(String filepath)`.  
 The purpose of this class is to define functionality needed by all kinds of file importers. Thus, if you want to create your own file-based importer plugin, you can use the AbstractFileImporter as a starting point.  
@@ -46,7 +46,7 @@ You can find the CrawlerImporter interface's JavaDoc [here](https://lucasbuschli
 
 If you want to create your own crawler importer, it will need to
 
-* be a subclass of [AbstractPlugin](AbstractPlugin)
+* be a subclass of [AbstractPlugin](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/common/AbstractPlugin.html)
 * implement the [CrawlerImporter](Interfaces#crawlerimporter) interface
 * provide an implementation for the function `importData(String username, String password)`
 * provide an implementation for all other abstract functions / functions declared in the implemented interfaces
