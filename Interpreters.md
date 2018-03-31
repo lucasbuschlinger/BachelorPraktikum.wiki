@@ -6,7 +6,7 @@ After importing data we usually want to apply data mining and machine learning i
 
 ### VaultInterpreter
 
-The VaultInterpreter is an abstract subclass of [AbstractPlugin](AbstractPlugin). It provides access to the database, as almost all interpreters will need that to preprocess the data. Furthermore, it implements the [Interpreter](Interpreter) interface which specifies a function needed by all interpreters: `interpret(List<VaultEntry> input)`. If you want to create your own interpreter plugin, you can use the VaultInterpreter as a starting point.  
+The VaultInterpreter is an abstract subclass of [AbstractPlugin](AbstractPlugin). It provides access to the database, as almost all interpreters will need that to preprocess the data. Furthermore, it implements the [Interpreter](Interfaces#interpreter) interface which specifies a function needed by all interpreters: `interpret(List<VaultEntry> input)`. If you want to create your own interpreter plugin, you can use the VaultInterpreter as a starting point.  
 Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/interpreter/VaultInterpreter.html).
 
 ---
