@@ -8,7 +8,7 @@ In the following you can find more information on these classes as well as some 
 ### FileExporter
 
 The FileExporter is the most abstract exporter class of the OpenDiabetes project. At the moment, all other abstract exporter classes as well as most of the actual exporter plugins inherit from this class. It is also a subclass of [AbstractPlugin](AbstractPlugin).  
-The FileExporter introduces two functions: `writeToFile(final String filepath, final List<T> data)` and `prepareData(List<U> data)`. It provides an implementation for `writeToFile(final String filepath, final List<T> data)` that is useful for exporting files in general. Furthermore, it implements the [Exporter](Exporter) interface which specifies another function needed by all exporters: `exportDataToFile(String filepath, List<U> data)`.  
+The FileExporter introduces two functions: `writeToFile(final String filepath, final List<T> data)` and `prepareData(List<U> data)`. It provides an implementation for `writeToFile(final String filepath, final List<T> data)` that is useful for exporting files in general. Furthermore, it implements the [Exporter](Interfaces#exporter) interface which specifies another function needed by all exporters: `exportDataToFile(String filepath, List<U> data)`.  
 The purpose of this class is to define functionality used by all file exporters.  
 Its JavaDoc can be found [here](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/exporter/FileExporter.html).
 
