@@ -29,7 +29,7 @@ To get started writing your own exporter for OpenDiabetes, check out this step b
 
 ## Plugin configuration
 
-Every plugin can provide a configuration file, which can be used by users to modify the behavior of the plugin. This configuration file needs to be put in the top-level directory of the plugin and needs to be named pluginid.properties, where pluginid is the Plugin ID specified in the plugin.properties file.
+Every plugin can provide a configuration file, which can be used by users to modify the behaviour of the plugin. This configuration file needs to be put in the top-level directory of the plugin and needs to be named pluginid.properties, where pluginid is the Plugin ID specified in the plugin.properties file.
 
 The minimum configuration option that every plugin needs to provide is the `compatiblePlugin` option. The value of this option needs to be a comma-separated list of Plugin IDs which represents all plugins that can be used with this plugin. If no other plugins are compatible, the value can just be empty.
 
