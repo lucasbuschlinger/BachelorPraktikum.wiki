@@ -1,27 +1,11 @@
-# Decide where to start
-Writing a new Importer is an easy task. To do so you must write a plugin extending the Importer Interface. There are two options to continue:
-1. Implement either the **FileImporter** or **CrawlerImporter** interface from scratch
-2. Use one of the existing abstractions **AbstractFileImporter** -->  **CSVImporter**
+Before you can begin writing a new Importer plugin it is good to clarify in advance what the basic operations are which the Importer plugin does and which provided functionality it can implement and use from the existing OpenDiabetes Importer system.
 
-Either way it is recommended to start with the [Boilerplate project](https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial).
+1. Plugin imports CSV type of files: See [CSVImporter](Importers#csvimporter)
 
-## Explaining the abstractions
-### No abstraction (implementing the [Importer Interface](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/Importer.java))
-This is the most generic point to start. Currently Importers are split into the two direct descendant interfaces namely [FileImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/fileimporter/FileImporter.java) and [CrawlerImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/crawlerimporter/CrawlerImporter.java) which should be implemented instead of the Importer interface itself.
+2. Plugin imports contents from one or multiple files: See [AbstractFileImporter](Importers#abstractfileimporter)
 
-### AbstractFileImporter (FileImporter)
-The [AbstractFileImporter](https://github.com/lucasbuschlinger/BachelorPraktikum/blob/master/src/de/opendiabetes/vault/plugin/importer/fileimporter/AbstractFileImporter.java) handles files for you and gives you an InputStream instead.
-What you have to implement:
-```java
-    protected List<VaultEntry> processImport(InputStream fileInputStream, String filenameForLogging);
-    protected boolean loadPluginSpecificConfiguration(Properties configuration)
-```
+3. Plugin imports from crawled websites: See [CrawlerImporter](Importers#crawler-importers)
 
-### CSVImporter
-If you are going to import CSV data this is your starting point. 
-What you have to implement:
-```java
-    protected List<VaultEntry> parseEntry(CsvReader csvReader);
-```
+4. None of the above: Checkout the [Importer Interface](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/importer/Importer.html) in the JavaDoc documentation
 
-
+It is recommended to start with the [Boilerplate project](https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial).
