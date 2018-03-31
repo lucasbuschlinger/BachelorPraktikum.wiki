@@ -6,6 +6,6 @@ Before you can begin writing a new importer plugin, it is a good idea to clarify
 
 3. Plugin imports from crawled websites: See [CrawlerImporter](Importers#crawler-importers)
 
-4. None of the above: Checkout the [Importer](Interfaces#importer) interface 
+4. None of the above: Check out the [Importer](Interfaces#importer) interface 
 
 It is recommended to start with the [Boilerplate project](https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial).
