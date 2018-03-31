@@ -7,7 +7,7 @@ There exist three types of plugins:
 Each of these types represents a step in processing data on their way to the database or out of it.
 ***
 ### Importer
-Importer plugins have the task to read any kind of file and transform their contents to so called [VaultEntries](https://github.com/lucasbuschlinger/BachelorPraktikum/wiki/Internal-Data-Structures#vaultentry).  
+Importer plugins have the task to read any kind of file and transform their contents to so called [VaultEntries](Internal-Data-Structures#vaultentry).  
 There are currently importers to import from CSV and Json based data.
 Especially for the CSV based importers there are several abstract classes which implement functionality used by multiple importers.
 
