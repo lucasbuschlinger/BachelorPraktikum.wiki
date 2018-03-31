@@ -29,6 +29,12 @@ All abstract exporter classes are located [here](https://github.com/lucasbuschli
 
 To get started writing your own Importer for OpenDiabetes check out this step by step [tutorial](Creating-an-Exporter).
 
+## Plugin configuration
+
+Every plugin can provide a configuration file which can be used by Users to modify the behavior of the plugin. This configuration file needs to be put in the top-level directory of the plugin and needs to be named pluginid.properties where pluginid is the Plugin ID specified in the plugin.properties file.
+
+The minimum configuration option that every plugin needs to provide is the `compatiblePlugin` option. The value of this option needs to be a comma-separated list of Plugin IDs which represents all plugins which can be used with this plugin. If no other plugins are compatible the value can just be empty.
+
 ## Plugin Help page
 Each plugin needs a help file which will be displayed in the OpenDiabetes GUI. This help page consists of basic information about the plugin for example the version, dependencies to other plugins and configuration options.
 In order to have a streamlined documentation about plugins you can find a template provided here: 
