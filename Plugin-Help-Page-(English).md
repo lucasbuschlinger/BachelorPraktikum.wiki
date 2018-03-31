@@ -14,7 +14,7 @@ The Sample plugin is an importer plugin, which imports data in the sample.smpl f
 
 Data example
 -----
-The sample.smpl format is a format used by the Sample Corp. An example can be found here: http://example.com/sample.smpl
+The .smpl format is a format used by the Sample Corp. An example can be found here: http://example.com/sample.smpl
 
 Configuration
 -----
@@ -27,4 +27,4 @@ The Sample plugin offers the following configuration options:
 
 Required Plugins
 -----
- - CSVImporterPlugin (http://example.com/CSVImporter)
+The Sample Plugin requires the CSVImporterPlugin (http://example.com/CSVImporter).
