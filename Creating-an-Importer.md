@@ -1,4 +1,4 @@
-Before you can begin writing a new importer plugin, it is a good idea to clarify in advance which basic operations the importer plugin needs to do and which provided functionality it can implement and use from the existing OpenDiabetes Importer system.
+Before you begin writing a new importer plugin, it is a good idea to clarify in advance which basic operations the importer plugin needs to do and which provided functionality it can implement and use from the existing OpenDiabetes Importer system.
 
 1. Plugin imports CSV type of files: See [CSVImporter](Importers#csvimporter)
 
