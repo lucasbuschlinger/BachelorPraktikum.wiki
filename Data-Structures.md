@@ -1,12 +1,12 @@
 # Overview
 The following types of data structures are available for use within OpenDiabetes:   
-* [Internal](#Internal-Data-Structures)
-* [For Exporting](#Data-Structures-for-Exporting)
+* [Internal](#internal-data-structures)
+* [For Exporting](#data-structures-for-exporting)
   
 
 ---
 ## Internal Data Structures
-These data structures represent how data is handled internally. Furthermore they are the relational model for how the data is represented within the database. For more information and the specific structures see [Internal Data Structures](Internal-Data-Structures).
+These data structures represent how data is handled internally. Furthermore, they are the relational model for how the data is represented within the database. For more information and the specific structures see [Internal Data Structures](Internal-Data-Structures).
 
 ---
 ## Data Structures for Exporting
