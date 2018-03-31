@@ -1,20 +1,20 @@
-This is an example help page. It needs to be provided in an Rnglish localized version as a help.md file in every plugin. You can also find this template in the following languages here:
+This is an example help page. It needs to be provided in an English localized version as a help.md file in every plugin. You can also find this template in the following languages here:
 
-* [German](Plugin-Help-Page-(german))
+* [German](Plugin-Help-Page-(German))
 
 **The English help file must be named `help.md` and placed in the plugin root folder (where also the `plugin.properties` is located)**
 
 # Sample Plugin
-Version 1.0.1  
+Version: 1.0.1  
 Classification: Importer
 
 Overview
 -----
-Sample plugin is an importer plugin which imports data in the sample.smpl format.
+The Sample plugin is an importer plugin, which imports data in the sample.smpl format.
 
 Data example
 -----
-The sample.smpl format ist a format used by the Sample Corp. and example can be found here: http://example.com/sample.smpl
+The sample.smpl format is a format used by the Sample Corp. An example can be found here: http://example.com/sample.smpl
 
 Configuration
 -----
