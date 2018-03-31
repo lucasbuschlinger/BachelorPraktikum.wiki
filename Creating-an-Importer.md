@@ -1,4 +1,4 @@
-Before you can begin writing a new Importer plugin it is good to clarify in advance what the basic operations are which the Importer plugin does and which provided functionality it can implement and use from the existing OpenDiabetes Importer system.
+Before you can begin writing a new importer plugin, it is a good idea to clarify in advance which basic operations the importer plugin needs to do and which provided functionality it can implement and use from the existing OpenDiabetes Importer system.
 
 1. Plugin imports CSV type of files: See [CSVImporter](Importers#csvimporter)
 
@@ -6,6 +6,6 @@ Before you can begin writing a new Importer plugin it is good to clarify in adva
 
 3. Plugin imports from crawled websites: See [CrawlerImporter](Importers#crawler-importers)
 
-4. None of the above: Checkout the [Importer Interface](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/plugin/importer/Importer.html) in the JavaDoc documentation
+4. None of the above: Checkout the [Importer](Interfaces#importer) interface 
 
 It is recommended to start with the [Boilerplate project](https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial).
