@@ -14,7 +14,7 @@ Other information specific to OpenDiabetes and the VaultEntry are its Type, the 
 
 ---
 ### SliceEntry
-The SliceEntry data structure is intended to be used internally in combination with filters. It represents a slice taken out of the overall data, as such it specifies the point in time it starts and how big (or rather how long) the slice is. For more specific information what fields and method it offers you should take a look at the [JavaDoc](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/container/SliceEntry.html) as it contains the most up-to-date information on the SliceEntry data structure.   
-Similarly to the VaultEntry there is additional information encapsulated in SliceEntries, such as the [SliceFilterType](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/container/SliceFilterType.html).   
+The SliceEntry data structure is intended to be used internally in combination with filters. It represents a slice taken out of the overall data, as such it specifies the point in time it starts and how big (or rather how long) the slice is. For more specific information on which fields and methods it offers, you should take a look at the [JavaDoc](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/container/SliceEntry.html) as it contains the most up-to-date information on the SliceEntry data structure.   
+Similarly to the VaultEntry, there is additional information encapsulated in SliceEntries, such as the [SliceFilterType](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/container/SliceFilterType.html).   
 
 Also available is the [SliceType](https://lucasbuschlinger.github.io/BachelorPraktikum/de/opendiabetes/vault/container/SliceType.html), denoting the size of a slice. This is currently **unused** and may be deprecated in the future.
