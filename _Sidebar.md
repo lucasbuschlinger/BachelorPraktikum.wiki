@@ -6,6 +6,7 @@
   * [Importers](Importers)
   * [Interpreters](Interpreters)
   * [Exporters](Exporters)
+  * [Hierarchy](Plugin-Hierarchy)
 * [Data Structures](Data-Structures)
   * [Internal Data Structures](Internal-Data-Structures)
   * [Data Structures for Exporting](Data-Structures-for-Exporting)
