@@ -1,11 +1,11 @@
-At some point you may want to create a new plugin type that is not a subclass of Importers/Exporters/Interpreters. The structure of OpenDiabetes which uses [PF4J](https://github.com/decebals/pf4j) for it's plugin management allows you to easily accommodate this case by defining a so-called Extension Point.  
+At some point you may want to create a new plugin type that is not a subclass of Importers/Exporters/Interpreters. The structure of OpenDiabetes, which uses [PF4J](https://github.com/decebals/pf4j) for its plugin management, allows you to easily accommodate this case by defining a so-called Extension Point.  
 
 As defined by [PF4J](https://github.com/decebals/pf4j) the important parts for plugins are  
 a) `ExtensionPoint`  
 b) `Extension`  
-An `ExtensionPoint`defines the hook of the plugin to hang onto. This is a 1-n relation, so there can be an endless amount of plugins defined to a single ExtensionPoint. Extension points usually are either a Java Interface or an abstract Java Class which defines the base functionality shared and subsequently implemented by all plugins of that type.
+An `ExtensionPoint`defines the hook of the plugin to hang onto. This is a 1-n relation, so there can be an endless amount of plugins defined to a single ExtensionPoint. Extension points usually are either a Java Interface or an abstract Java Class, which defines the base functionality shared and subsequently implemented by all plugins of that type.
 
-When using an Interface as an Extension Point the code has to look something like this:  
+When using an interface as an Extension Point, the code has to look something like this:  
 ```
 public interface Magic extends ExtensionPoint {
     
@@ -16,7 +16,7 @@ public interface Magic extends ExtensionPoint {
    public Object getVariable();
 }
 ```
-Similarly, it looks like this when declaring an abstract Class as an Extension Point:
+Similarly, it looks like this when declaring an abstract class as an Extension Point:
 ```
 public abstract class Magic extends ExtensionPoint {
 
