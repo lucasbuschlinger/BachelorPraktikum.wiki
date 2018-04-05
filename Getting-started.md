@@ -8,6 +8,7 @@ The project was setup using [IntelliJ IDEA](https://www.jetbrains.com/idea/) whi
 
 The guide covers how to setup the project using [IntelliJ IDEA](https://www.jetbrains.com/idea/), for a detailed description in other IDE's refer to the [Sample Plugin Project](https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial/blob/master/README.md#importing-and-building-with-ides)
 
+**TODO: REPLACE WITH NETBEANS**
 ### IntelliJ
 1. Use File > Open... to import the sources. 
 
