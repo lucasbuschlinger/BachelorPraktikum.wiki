@@ -2,21 +2,22 @@
 
 Either download the latest version of the source code [here (GitHub)](https://github.com/lucasbuschlinger/BachelorPraktikum/archive/master.zip) or clone the git repository from GitHub.
 
-## Setting up the project
+The internal build system that is used (Ant) makes it possible to integrate the project in almost any common IDE like [NetBeans](https://netbeans.org/).
 
-The project was setup using [IntelliJ IDEA](https://www.jetbrains.com/idea/) which is recommended to use, but the internal build system that is used (Ant) makes it possible to integrate the project in almost any common IDE like [NetBeans](https://netbeans.org/) or [Eclipse](https://eclipse.org/getting_started/). 
+This guide covers how to setup the project using [NetBeans](https://netbeans.org/).
 
-The guide covers how to setup the project using [IntelliJ IDEA](https://www.jetbrains.com/idea/), for a detailed description in other IDE's refer to the [Sample Plugin Project](https://github.com/Magnusgaertner/OpenDiabetesPluginTutorial/blob/master/README.md#importing-and-building-with-ides)
+The repository is already set up as a NetBeans project, which makes it easy to get started:
 
-**TODO: REPLACE WITH NETBEANS**
-### IntelliJ
-1. Use File > Open... to import the sources. 
+1. Use `File > Open Project` to open the import dialogue.
 
-2. Mark the BaseLibs and libs folders as Resources Root and add the jars inside as libraries to the project. Also mark src as Sources Root. 
+2. Select the folder where you cloned the repository to and click `Open Project`.
 
-3. Right-click the build.xml and add it as an Ant build file. You can then open the belonging pane under View > Tools Windows > Ant Build. 
+Now you are all set to start and develop plugins or make changes to the base.
+Current mappings of Ant targets and NetBeans' buttons are (button = target):
+- `Build Project` = plugin (building the plugins)
+- `Run Project` = build-base (building the jar file for the OpenDiabetes Base)  
 
-4. Finally, you have to set the project's SDK under File > Project Structure... > Project. The targets can be executed by simply double clicking them.
+Other targets can be executed by right-clicking the `build.xml` in the `Projects` pane under `Run Target`.
 
 ## Further steps
 
